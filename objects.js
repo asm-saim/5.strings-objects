@@ -10,6 +10,8 @@ console.log(info["roll"]);
 const person = {
     name: "Amin",
     roll: 34,
+    class: 10,
+    status: "alive",
     "permanent address": "USA"
 }
 console.log(person.roll);
@@ -24,3 +26,15 @@ console.log(person["permanent address"])
 //set value
 person["permanent address"] = "AUSTRALIA"
 console.log(person["permanent address"])
+
+
+//keys, values:
+const objKeys = Object.keys(person);
+const objValues = Object.values(person)
+
+//entries - get both keys and values together as an array of [key,value] pairs
+console.log(Object.entries(person))
+
+//delete any key-value pair
+delete person.class;
+delete person["status"]
