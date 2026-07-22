@@ -19,8 +19,4 @@ if (sentence.endsWith("r")) {
 //concat: joins 2 string
 console.log(sentence.concat(' ', sentence2))
 
-//slice- returns characters from start index upto end.
-
-//split & join are the bridge between string-array. 
-//split- turns array into string
-//join- turns array into string
+/

@@ -1,12 +1,17 @@
-const sentence = "I am a programmer";
-const sentence2 = "Good Luck"
+//slice, split, join:
 
-//slice:
+const sentence = "I am a programmer";
+
+
+//slice- returns characters from start index upto end.
 console.log(sentence.slice(1, 4))
 
-//split:
+
+//split & join are the bridge between string-array. 
+
+//split- turns string into array
 const makeSArray=sentence.split(" ");
 console.log(makeSArray);
 
-//join:
+//join- turns array into string
 console.log(makeSArray.join(' '))
