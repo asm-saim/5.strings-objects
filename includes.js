@@ -19,4 +19,3 @@ if (sentence.endsWith("r")) {
 //concat: joins 2 string
 console.log(sentence.concat(' ', sentence2))
 
-/
